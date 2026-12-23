@@ -1,6 +1,6 @@
 # Meruyert Oshayeva
 
-**Security engineering — detection-as-code, network threat hunting, and cloud identity.**
+**SOC analyst — detection engineering, threat hunting, and incident response.**
 
 I build evidence-first workbenches: deterministic, tested systems where every number in the live demo traces back to an event, a rule, or a test.
 
@@ -9,8 +9,8 @@ I build evidence-first workbenches: deterministic, tested systems where every nu
 | Project | Live | What it does |
 | --- | --- | --- |
 | **[Penumbra](https://github.com/Meruyert5/penumbra)** | [Open workbench](https://meruyert5.github.io/penumbra/) | **Detection & response.** 50 Sigma rules compiled to Elasticsearch EQL/KQL, run across 494,254 events, correlated into 8 specs and 3 investigated cases. 80 tests. |
-| **[Limen](https://github.com/Meruyert5/limen)** | [Open workbench](https://meruyert5.github.io/limen/) | **Network threat hunting.** 35 public packet captures parsed with Zeek and Suricata into 493,620 normalized events, 5 hunts, 12 detections, and a PCAP-to-detection walkthrough. 185 tests. |
 | **[Apsis](https://github.com/Meruyert5/apsis)** | [Open workbench](https://meruyert5.github.io/apsis/) | **Cloud identity.** 64 AWS accounts and 1,024 identities resolved into 512 privilege-escalation routes, and the minimum cut (128 edges) that closes them all. 500,000 CloudTrail events. 118 Python + 19 logic tests. |
+| **[Limen](https://github.com/Meruyert5/limen)** | [Open workbench](https://meruyert5.github.io/limen/) | **Network threat hunting.** 35 public packet captures parsed with Zeek and Suricata into 493,620 normalized events, 5 hunts, 12 detections, and a PCAP-to-detection walkthrough. 185 tests. |
 
 All three are MIT-licensed and pass CI. They connect as a suite: Apsis (cloud identity) and Limen (network) each deliver a structured handoff pack into Penumbra, the detection and response hub.
 
