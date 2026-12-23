@@ -27,6 +27,10 @@ All three are MIT-licensed and pass CI. They connect as a suite: Apsis (cloud id
 - Cloud identity: IAM privilege escalation, attack-path graphs, minimum cut
 - AI agent safety: pre-tool-call guardrails and benchmarks
 
+## Tooling
+
+- **[Interlock](https://github.com/Meruyert5/interlock)** — pre-tool-call guardrails for AI agents: TOML policy checks, canonical matching, an MCP stdio proxy, a JSONL audit log, and a 153-case bypass corpus.
+
 ## Also on GitHub
 
 - [after-the-alert-bench](https://github.com/Meruyert5/after-the-alert-bench) — benchmark harness for *After the Alert*, measuring whether timely guardrail interventions prevent harm without breaking benign work.
