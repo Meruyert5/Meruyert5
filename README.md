@@ -29,7 +29,7 @@ All three are MIT-licensed and pass CI. They connect as a suite: Apsis (cloud id
 
 ## Tooling
 
-- **[Interlock](https://github.com/Meruyert5/interlock)** - pre-tool-call guardrails for AI agents: TOML policy checks, canonical matching, an MCP stdio proxy, a JSONL audit log, a 153-case bypass corpus, and a [live signal-box workbench](https://meruyert5.github.io/interlock/).
+- **[Interlock](https://github.com/Meruyert5/interlock)** - pre-tool-call guardrails for AI agents: TOML policy checks, canonical matching, an MCP stdio proxy, a JSONL audit log, a 153-case bypass corpus, and a [live locksmith workbench](https://meruyert5.github.io/interlock/).
 
 ## Also on GitHub
 
